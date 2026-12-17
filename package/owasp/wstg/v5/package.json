@@ -25,6 +25,7 @@
   "zerobias": {
     "package": "owasp.wstg.v5.benchmark",
     "import-artifact": "benchmark",
-    "dataloader-version": "1.0.0"
+    "dataloader-version": "1.0.0",
+    "documentation": "README.md"
   }
 }
