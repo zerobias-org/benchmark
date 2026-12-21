@@ -2,12 +2,6 @@
 
 Benchmark package for **OWASP WSTG** in the ZeroBias catalog. The OWASP Web Security Testing Guide (WSTG) is a cybersecurity testing resource for web application developers and security professionals. This package holds 107 test cases from a draft of version 5.0, which OWASP is still developing.
 
-## Catalog notes
-
-- Version 5.0 is not a released version. As of December 2026, OWASP's project page says 5.0 is in development and lists v4.2 as the latest version. `index.yml` gives the version as `v5` and the status as `approved`.
-- The test codes and names match OWASP's draft checklist of 14 August 2024. The draft has changed since then, so a code here can name a different test in the current draft (for example, `WSTG-ATHN-01`), and the `WSTG-INPV` codes are no longer used there.
-- Five test cases have only a title: `WSTG-ATHN-01`, `WSTG-CONF-08`, `WSTG-ERRH-02`, `WSTG-INFO-09` and `WSTG-INPV-03`. In that draft, OWASP had removed `WSTG-CONF-08` and merged the other four into other tests.
-
 ## What it covers
 
 | Part | What it is |
